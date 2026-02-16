@@ -49,7 +49,7 @@ function Navbar() {
 
                         <li><Link href="/products">Products</Link></li>
                         <li><Link href="/categories">Categories</Link></li>
-                        <li><Link href="/brands">Brands</Link></li>
+                       
 
                         {session && (
                             <>

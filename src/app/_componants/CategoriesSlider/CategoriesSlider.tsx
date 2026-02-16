@@ -1,18 +1,18 @@
-import CategoriesSwipper from "../CategoriesSwipper/CategoriesSwipper";
+// import CategoriesSwipper from "../CategoriesSwipper/CategoriesSwipper";
 
 
-export default async function CategoriesSlider() {
+// export default async function CategoriesSlider() {
 
-    const res = await fetch ("https://ecommerce.routemisr.com/api/v1/categories")
-    const {data} = await res.json()
+//     const res = await fetch ("https://ecommerce.routemisr.com/api/v1/categories")
+//     const {data} = await res.json()
 
-    console.log(data);
+//     console.log(data);
     
 
-  return (
-  <>
-   < CategoriesSwipper categories = {data} />
+//   return (
+//   <>
+//    {/* < CategoriesSwipper categories = {data} /> */}
   
   
-  </>
-)}
+//   </>
+// )}
